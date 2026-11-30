@@ -28,7 +28,7 @@
 
 I'm a founder and operator with **14+ years** across venture building, product strategy, growth systems and applied AI: from zero-to-one products to funded ventures, acquired businesses and scaled audiences.
 
-I'm most useful in consequential, under-defined situations: a zero-to-one product, a stalled growth engine, an AI opportunity that needs a real operating model, or a business where product and distribution decisions have to be connected. Today I'm Head of AI & Growth at [IQDigital](https://github.com/iqdigital-hr) and the founder behind three ventures in active development.
+I'm most useful in consequential, under-defined situations: a zero-to-one product, a stalled growth engine, an AI opportunity that needs a real operating model, or a business where product and distribution decisions have to be connected. Today I'm Head of AI & Growth at [IQDigital](https://github.com/iqdigital-hr), where I lead the products below.
 
 <br>
 
@@ -40,13 +40,16 @@ I'm most useful in consequential, under-defined situations: a zero-to-one produc
 
 ## ▍Now building
 
-| | Venture | What it is | My role |
+| | Product | What it is | My role |
 |---|---|---|---|
 | 🦷 | [**Faurenis**](https://dinomacek.com/work/faurenis) | An AI-native clinical operating system for dentists and clinics: clinical copilot, ambient scribe, voice periodontal charting and imaging intelligence. PMS-neutral by design. | Product vision, AI architecture, compliance, go-to-market |
 | 🏥 | [**Bolnice.hr**](https://dinomacek.com/work/bolnice-hr) | An AI-powered healthcare platform connecting patients, clinics, doctors, booking and care, built as infrastructure for private healthcare rather than another directory. | Product vision, marketplace and platform architecture |
-| 🤖 | [**IQAds.io**](https://dinomacek.com/work/iqads) | A multi-agent growth operating system that orchestrates content, paid media, social, SEO, analytics and CRM around goals instead of tools, with explicit levels of agent autonomy. | Product vision, multi-agent architecture, agent governance |
+| 🤖 | [**iqads.io**](https://dinomacek.com/work/iqads) | A multi-agent growth operating system that orchestrates content, paid media, social, SEO, analytics and CRM around goals instead of tools, with explicit levels of agent autonomy. | Product vision, multi-agent architecture, agent governance |
+| 🛒 | [**RetailShelf Media**](https://retailshelfmedia.com) | ShelfOS, the operating system for the retail shelf edge: LED shelf displays running a sellable retail media network and ERP-synced, Omnibus-compliant pricing, with governed AI and proof from every screen. | Product lead |
+| ✈️ | [**ITC Travel CRM**](https://iqdigital.agency/case-studies/itctravel) | CRM and booking operations for ITC Travel's international travel business, on top of a rebuilt flight-and-stay search. | Project lead |
+| 🩺 | [**Primamed CRM**](https://iqdigital.agency/case-studies/primamed) | Patient CRM for Primamed, the specialist hospital whose platform has booked 30K+ appointments: secure intake, booking and patient data. | Project lead |
 
-<sub>All three are in active development. Nothing above is a performance claim.</sub>
+<sub>Built with the team at <a href="https://github.com/iqdigital-hr">IQDigital</a>. Faurenis, Bolnice.hr and iqads.io are in active development. Nothing above is a performance claim.</sub>
 
 ## ▍Proof
 
